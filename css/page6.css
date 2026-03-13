@@ -1,0 +1,278 @@
+body{
+
+margin:0;
+font-family:Arial;
+background:linear-gradient(180deg,#fc0505,#0804f5);
+display:flex;
+justify-content:center;
+}
+
+.container{
+
+width:90%;
+max-width:600px;
+text-align:center;
+color:white;
+}
+
+h1{
+
+font-size:40px;
+margin-top:30px;
+
+}
+
+.subtitle{
+
+margin-bottom:30px;
+
+}
+
+
+/* countdown */
+
+/* العداد */
+
+.love-counter{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+margin:40px 0;
+
+flex-wrap:wrap;
+
+}
+
+/* مربعات الوقت */
+
+.time-box{
+
+background:white;
+
+padding:20px 25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+
+text-align:center;
+
+min-width:90px;
+
+transition:0.3s;
+
+}
+
+.time-box:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 35px rgba(0,0,0,0.25);
+
+}
+
+/* الرقم */
+
+.time-box span{
+
+font-size:28px;
+
+font-weight:bold;
+
+color:#ff4d88;
+
+display:block;
+
+}
+
+/* النص */
+
+.time-box p{
+
+margin-top:5px;
+
+font-size:14px;
+
+color:#666;
+
+}
+/* buttons */
+
+button{
+
+padding:18px;
+
+border:none;
+
+border-radius:40px;
+
+font-size:18px;
+
+background:white;
+
+color:#ff4d88;
+
+cursor:pointer;
+
+transition:all 0.3s ease;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+
+gap: 18px;
+
+}
+
+/* عند المرور بالماوس */
+
+button:hover{
+
+transform:translateY(-4px) scale(1.03);
+
+background:#ffe6f2;
+
+box-shadow:0 12px 25px rgba(0,0,0,0.25);
+
+}
+
+/* عند الضغط */
+
+button:active{
+
+transform:scale(0.96);
+
+}
+
+/* sections */
+
+/* صندوق الرسالة */
+#message{
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+margin-top:40px;
+
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+
+text-align:center;
+
+font-size:18px;
+
+color:#444;
+
+line-height:1.8;
+
+transition:0.3s;
+
+}
+
+/* عنوان الرسالة */
+
+#message h2{
+
+color:#ff4d88;
+
+margin-bottom:15px;
+
+}
+
+/* حركة عند مرور الماوس */
+
+#message:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 20px 40px rgba(0,0,0,0.25);
+
+}
+
+/* gallery */
+
+.gallery-container{
+
+overflow:hidden;
+width:100%;
+display:flex;
+justify-content:center;
+
+}
+
+.gallery{
+
+display:flex;
+gap:20px;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+padding:20px;
+
+}
+
+.gallery::-webkit-scrollbar{
+display:none;
+}
+
+.card{
+
+min-width:90%;
+max-width:90%;
+scroll-snap-align:center;
+background:white;
+border-radius:20px;
+padding:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+
+}
+
+
+
+.card img{
+
+width:100%;
+border-radius:15px;
+display:block;
+
+}
+
+/* video */
+
+video{
+
+width:100%;
+border-radius:15px;
+margin-top: 10px;
+
+}
+
+
+/* الهلال */
+.moon {
+  position: fixed;
+  top: 40px;
+  right: 40px;
+  font-size: 50px;
+  z-index: 500;
+  pointer-events: none;
+}
+
+/* القلوب */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  color: #ff4d88;
+  animation: floatUp 6s linear infinite;
+  pointer-events: none;
+}
+
+/* حركة الصعود */
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity:1; }
+  100% { transform: translateY(-120vh) rotate(360deg); opacity:0; }
+}
